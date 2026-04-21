@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "voicevox-lm"
+version = "0.1.0"
+description = "Character voice response and prosody comparison system for VOICEVOX and LLM experiments."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "Pillow>=11.2",
+  "PyYAML>=6.0",
+  "pydantic>=2.11,<3",
+  "requests>=2.32",
+  "streamlit>=1.44",
+]
+
+[project.optional-dependencies]
+dev = [
+  "build>=1.2",
+  "pytest>=8.3",
+]
+
+[project.scripts]
+voicevox-lm = "voicevox_lm.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/voicevox_lm"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+  "src",
+  "config",
+  "tests",
+  "app.py",
+  "README.md",
+  "requirements.txt",
+  "pyproject.toml",
+  ".env.example",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

@@ -1,0 +1,162 @@
+[
+  {
+    "surface": "OpenAI",
+    "reading": "オープンエイアイ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "1d8aca50-2ef0-47c7-8a15-874d270b7985"
+  },
+  {
+    "surface": "LLM",
+    "reading": "エルエルエム",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 5,
+    "priority": 10,
+    "engine_uuid": "4f1aa6d8-112c-4cfd-9f24-84aaafe3c42c"
+  },
+  {
+    "surface": "エルエルエム",
+    "reading": "エルエルエム",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 5,
+    "priority": 10,
+    "engine_uuid": "a10b726a-8c92-4d39-b7a1-785a121db6c8"
+  },
+  {
+    "surface": "オープンエーアイ",
+    "reading": "オープンエーアイ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "689b7575-bc8b-4b64-8b2c-f94f94488987"
+  },
+  {
+    "surface": "一票",
+    "reading": "イッピョウ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 1,
+    "priority": 10,
+    "engine_uuid": "e66b172c-a564-41e5-b904-13546cd5561f"
+  },
+  {
+    "surface": "別",
+    "reading": "ベツ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "8bbc797f-6bdf-483f-9835-7b4ced654cd3"
+  },
+  {
+    "surface": "ずんだもん先輩",
+    "reading": "ズンダモンセンンパイ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 1,
+    "priority": 10,
+    "engine_uuid": "bd1375cd-8674-4186-b008-b9099ae57413"
+  },
+  {
+    "surface": "そうね",
+    "reading": "ソウネ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 1,
+    "priority": 10,
+    "engine_uuid": "7209547c-bb79-4baa-b237-b12288dc411a"
+  },
+  {
+    "surface": "安定性",
+    "reading": "アンテイセイ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "11011060-24e8-4266-affc-b7def14f1fb0"
+  },
+  {
+    "surface": "自由度",
+    "reading": "ジユウド",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "72adc4d1-94de-4354-a4d0-5797d626b72e"
+  },
+  {
+    "surface": "あーし",
+    "reading": "アーシ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "7a78039a-fa2c-458e-b497-cf212850d264"
+  },
+  {
+    "surface": "その通り",
+    "reading": "ソノトオリ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 3,
+    "priority": 10,
+    "engine_uuid": "2a01a6e6-1447-4848-92eb-071624046040"
+  },
+  {
+    "surface": "安全面",
+    "reading": "アンゼンメン",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 5,
+    "priority": 10,
+    "engine_uuid": "3828b37f-7122-4cb8-bf8e-c54549573da5"
+  },
+  {
+    "surface": "あと",
+    "reading": "アト",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 1,
+    "priority": 10,
+    "engine_uuid": "fab8cddd-a573-4ef4-b1e6-8d5094fea901"
+  },
+  {
+    "surface": "楽さ",
+    "reading": "ラクサ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 0,
+    "priority": 10,
+    "engine_uuid": "c7882316-2ad1-4f0a-b54f-01ffd7410111"
+  },
+  {
+    "surface": "積み上がりやすい",
+    "reading": "ツミアガリヤスイ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 6,
+    "priority": 10,
+    "engine_uuid": "dd38ce32-906b-4789-92b4-6da7ccf6cf68"
+  },
+  {
+    "surface": "向いてる",
+    "reading": "ムイテル",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 3,
+    "priority": 10,
+    "engine_uuid": "34b8e7d1-d434-401b-a1bf-dca1d6a7726a"
+  },
+  {
+    "surface": "安定感",
+    "reading": "アンテイカン",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 5,
+    "priority": 10,
+    "engine_uuid": "6c69e447-701c-4b89-91eb-27d585142ee5"
+  },
+  {
+    "surface": "一枚上",
+    "reading": "イチマイウエ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 3,
+    "priority": 10,
+    "engine_uuid": "27b06fa6-8204-4c20-9b5d-8e755df0882d"
+  },
+  {
+    "surface": "柔軟性",
+    "reading": "ジュウナンセイ",
+    "word_type": "PROPER_NOUN",
+    "accent_type": 6,
+    "priority": 10,
+    "engine_uuid": "4df68263-3311-47be-aaee-80840eeb0338"
+  }
+]

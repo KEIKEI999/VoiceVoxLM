@@ -1,0 +1,23 @@
+[
+  {"id": "greeting_01", "category": "greeting", "text": "おはよう"},
+  {"id": "greeting_02", "category": "greeting", "text": "こんにちは"},
+  {"id": "explain_01", "category": "explain", "text": "この機能は何？"},
+  {"id": "qa_01", "category": "qa", "text": "今日は忙しい？"},
+  {"id": "surprise_01", "category": "surprise", "text": "えっ、本当？"},
+  {"id": "apology_01", "category": "apology", "text": "ごめん、ちょっと待って"},
+  {"id": "request_01", "category": "request", "text": "これを手伝って"},
+  {"id": "positive_01", "category": "positive", "text": "それはいいね"},
+  {"id": "negative_01", "category": "negative", "text": "それは難しいかも"},
+  {"id": "english_01", "category": "english_mixed", "text": "OpenAI API を使うとどう変わる？"},
+  {"id": "term_01", "category": "technical", "text": "OVMS って何？"},
+  {"id": "term_02", "category": "technical", "text": "VOICEVOX Engine と Core の違いは？"},
+  {"id": "continue_01", "category": "continued_chat", "text": "今までの話をまとめて"},
+  {"id": "continue_02", "category": "continued_chat", "text": "もう少し詳しく説明して"},
+  {"id": "continue_03", "category": "continued_chat", "text": "別の見方もある？"},
+  {"id": "auto_01", "category": "auto_dialogue", "text": "このテーマで 3 人で話して"},
+  {"id": "auto_02", "category": "auto_dialogue", "text": "lab 口パクの利点を話して"},
+  {"id": "compare_01", "category": "compare", "text": "OpenAI とローカル LLM の違いを整理して"},
+  {"id": "compare_02", "category": "compare", "text": "Engine と Core の向き不向きを教えて"},
+  {"id": "compare_03", "category": "compare", "text": "比較実験のやり方を提案して"}
+]
+

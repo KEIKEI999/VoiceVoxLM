@@ -1,0 +1,20 @@
+{
+  "left_eye": {
+    "left": 220,
+    "top": 235,
+    "width": 60,
+    "height": 30
+  },
+  "right_eye": {
+    "left": 360,
+    "top": 235,
+    "width": 60,
+    "height": 30
+  },
+  "mouth": {
+    "left": 245,
+    "top": 330,
+    "width": 150,
+    "height": 100
+  }
+}

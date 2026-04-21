@@ -1,0 +1,66 @@
+llm:
+  provider_default: openai
+  max_retries: 1
+  timeout_sec: 180
+  allow_mock_fallback: false
+
+conversation:
+  mode_default: chat
+  recent_turns_for_context: 4
+  summary_update_every_n_turns: 5
+
+auto_dialogue:
+  speaker_order: [shikoku_metan, zundamon, kasukabe_tsumugi]
+  speaker_selection_mode: fixed_order
+  max_turns: 9
+  repeated_similarity_stop_count: 2
+  roles:
+    shikoku_metan: explainer
+    zundamon: naive_questioner
+    kasukabe_tsumugi: intuitive_summarizer
+
+tts:
+  backend_default: engine
+  allow_mock_fallback: true
+  sample_rate: 24000
+  characters:
+    shikoku_metan:
+      engine_style_id: 2
+      core_style_id: 2
+      core_vvm_path: ./tools/voicevox_core/models/vvms/0.vvm
+    zundamon:
+      engine_style_id: 3
+      core_style_id: 3
+      core_vvm_path: ./tools/voicevox_core/models/vvms/0.vvm
+    kasukabe_tsumugi:
+      engine_style_id: 8
+      core_style_id: 8
+      core_vvm_path: ./tools/voicevox_core/models/vvms/0.vvm
+
+avatar:
+  enabled: true
+  lip_sync_enabled: true
+  blink_enabled: true
+  lip_sync_offset_ms: -40
+  blink_interval_min_ms: 2500
+  blink_interval_max_ms: 5000
+
+avatar_layout:
+  canvas_size: 640
+  characters:
+    shikoku_metan:
+      left_eye: { left: 220, top: 235, width: 60, height: 30 }
+      right_eye: { left: 360, top: 235, width: 60, height: 30 }
+      mouth: { left: 245, top: 330, width: 150, height: 100 }
+    zundamon:
+      left_eye: { left: 220, top: 235, width: 60, height: 30 }
+      right_eye: { left: 360, top: 235, width: 60, height: 30 }
+      mouth: { left: 245, top: 330, width: 150, height: 100 }
+    kasukabe_tsumugi:
+      left_eye: { left: 220, top: 235, width: 60, height: 30 }
+      right_eye: { left: 360, top: 235, width: 60, height: 30 }
+      mouth: { left: 245, top: 330, width: 150, height: 100 }
+
+experiment:
+  compare_four_conditions: true
+  save_all_artifacts: true
